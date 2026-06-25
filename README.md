@@ -3,6 +3,9 @@
 PicSearch is a responsive image search web app built with **HTML, CSS and JavaScript**.  
 It uses the **Unsplash API** to search and display high-quality images based on the user's keyword.
 
+## 🌐 Live Demo
+👉 [View PicSearch Live](https://stupendous-dusk-596d3e.netlify.app/)
+
 ## Features
 - Search for any image by keyword
 - Displays results in a responsive grid layout
@@ -43,4 +46,3 @@ picsearch/
 - You need an Unsplash API access key for the app to work.
 - Keep the access key safe and replace it with your own if needed.
 - The search results appear instantly without page reload.
-
